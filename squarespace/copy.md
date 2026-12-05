@@ -23,7 +23,7 @@ Name rule: **SHASE** everywhere; **shasedrmz** only in the slogan, the domain an
 
 ---
 
-## Home
+## Home (3 sections only: less is weightless)
 
 ### 1 · Hero (full height, full grin logo on the right)
 - Label: `// SHASEDRMZ — SHASE YOUR DREAMS`
@@ -37,25 +37,13 @@ Name rule: **SHASE** everywhere; **shasedrmz** only in the slogan, the domain an
 - Body: Everything we build ends up here. Click anything. Break it. Tell us.
 - Button: **All projects** → /work
 
-### 3 · What we make (4 columns)
-- Label: `// WHAT WE MAKE`
-- **H2:** Four kinds of trouble
-- **Tools** — Small utilities that fix one annoying thing really well.
-- **Apps** — Bigger builds for the web and your phone.
-- **Games** — Browser games you can play in ten seconds and lose an hour to.
-- **Software** — Experiments in AI, automation and everything in between.
-
-### 4 · The Club (teaser + waitlist — Newsletter block)
+### 3 · The Club (waitlist + contact, final section)
 - Label: `// SOMETHING IS COMING`
 - **H2:** The club opens soon.
 - Body: SHASE is becoming a members' club for people who build the future: a small, invite-first circle of builders, artists and tinkerers working on AI and tech together. Membership opens later. The waitlist is open now.
 - Newsletter block: placeholder "your@email.com", button **Join the waitlist**
 - Small text: No spam. One email when the doors open.
-
-### 5 · Talk to us (CTA band)
-- **H2:** Got an idea? A bug? A reason we should meet?
-- Body: We read everything. Collaborations, feedback, wild ideas — send it over.
-- Button: **Contact us** → /contact
+- Then: Or just talk to us: raul@shasedrmz.org · dennis@shasedrmz.org · X @necioplit
 
 ---
 
