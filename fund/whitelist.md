@@ -75,10 +75,14 @@
 8.3 **Quarterly:** a full review, the Nine Lives count, and a Catalogue revision vote.
 8.4 Each member's track record (proposals made, verdicts) is recorded. It earns respect, never extra votes or money.
 
-## Article 9 — Transparency
-9.1 **Public:** the Vault address, the Whitelist, total Vault value, unit price, number of members, Nine Lives count, and the list of executed decisions.
-9.2 **Members only:** proposals in discussion, the Catalogue, each member's units, and identities (unless a member chooses to be public).
-9.3 What is published is a record, not an offer. The Vault doesn't solicit investment and doesn't promise returns.
+## Article 9 — Disclosure: show the grin, hide the cat
+9.1 **Principle:** the public sees how the Vault *behaves*, never how much it *holds*. Money, positions and keys stay inside.
+9.2 **Always public:** this Whitelist in full, the number of seats taken (e.g. 2 / 21), weeks running, the Nine Lives count, how many decisions have been made, and their verdict record (right / lucky / unlucky / wrong).
+9.3 **Public, but redacted:** the decision log shows each decision's ID, date, outcome and verdict, with the asset and size blacked out. **A decision is declassified** (asset revealed, size still hidden) **after 90 days.** Members may vote to extend this delay as the club grows.
+9.4 **Members only, always:** Vault value, unit price, positions, the Vault and Treasury addresses, the Catalogue, open proposals and votes, each member's units, and the ledger.
+9.5 **Identities:** founders may be public. Other members are anonymous unless they choose otherwise.
+9.6 **Candidates** may be shown proof of the Vault (for example a live view of its balance) privately, by a member, once they have been invited. Never in public.
+9.7 What is published is a record, not an offer. The Vault doesn't solicit investment, doesn't publish returns, and doesn't promise any.
 
 ## Article 10 — Treasury
 10.1 Entry fees go to a separate Treasury wallet, which also needs multiple signatures.

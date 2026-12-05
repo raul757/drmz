@@ -27,7 +27,7 @@ member holds a key, **the vote and the transaction are the same act.**
 | 5 | Set up the clubhouse | **Discord** server | Forums, roles and bots beat Telegram for structure. Use Telegram only for push alerts. |
 | 6 | Set up the ledger | Google Sheet (day 1), later automatic | Contributions, units, unit price, decisions |
 | 7 | Send the first contribution | $50 USDC each → Vault | Units issued at $1.00 |
-| 8 | Publish the Vault page and the Whitelist on shasedrmz.org | Squarespace (see website.md) | Public record |
+| 8 | Publish the Vault page and the Whitelist on shasedrmz.org | Squarespace (see website.md) | Public face: behavior, not money (Whitelist Art. 9) |
 
 ### Discord channels
 - `#lobby`: talk
@@ -69,7 +69,7 @@ A Discord bot that posts pending Safe transactions, chases missing signatures an
 posts the unit price and keeps the ledger. It reads everything and can move nothing.
 
 **Phase 3 (growth phase): an executor bot with handcuffs.**
-- **Votes happen on Snapshot.** It's free, members vote with their wallets, and every vote is public and verifiable.
+- **Votes happen on Snapshot.** It's free, and members vote with their wallets. Use a private/shielded voting setting or a members-only space, so votes aren't visible to the public (Whitelist Art. 9).
 - **Passed votes are executed by a module attached to the Safe** (e.g. UMA's oSnap, which executes Snapshot results on-chain).
 - **The bot's permissions are limited** with a roles module (e.g. Zodiac Roles). It can only call approved contracts, only trade assets on the list, and only within size limits.
 - **At that point the Whitelist is literally code.** The bot can't break the rules because the rules are its permissions.
@@ -109,6 +109,22 @@ This is a design, not legal advice. Have a lawyer check it, but here's why the d
 6. **On- and off-ramps:** buy USDC through a regulated exchange in your own name, then send it to the Vault. Never route other people's money through a personal account.
 
 ---
+
+## Disclosure ladder (who sees what, over time)
+
+| | Phase 1 · Open door (2–5 members) | Phase 2 · The veil (6–21) | Phase 3 · Closed (full) |
+|---|---|---|---|
+| Whitelist | Public, full | Public, full | Public, full |
+| Seats, weeks, lives | Public | Public | Seats only |
+| Verdict record | Public, per decision | Public, totals only | Hidden |
+| Decision log | Redacted, declassified after 90 days | Redacted, after 180 days | Hidden |
+| Founders | Public (Raul, Dennis) | Public | Public |
+| Vault value, positions, address | Members only | Members only | Members only |
+| Catalogue, proposals, votes | Members only | Members only | Members only |
+
+The logic: early on, openness is the marketing. People join something they can see working.
+As seats fill up, the less outsiders can see, the more the seats are worth. The rules are the one
+thing that stays fully public in every phase, because the rules are what people trust.
 
 ## Roadmap
 - **Week 0:** setup above, first contributions, Vault page live.

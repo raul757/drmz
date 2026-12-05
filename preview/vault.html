@@ -83,6 +83,14 @@
   .log div{display:grid;grid-template-columns:150px 1fr 120px 140px;padding:20px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--soft)}
   .log .id{color:var(--muted);font-variant-numeric:tabular-nums}
   .log .ok{color:var(--text)}
+  .bar{display:inline-block;height:14px;background:var(--text);opacity:.85;vertical-align:middle;border-radius:2px}
+  .locked{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px}
+  .locked .t{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px;min-height:190px}
+  .locked .t .k{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .locked .t .blur{filter:blur(9px);margin-top:26px;font-size:34px;font-weight:500;letter-spacing:-.03em;user-select:none}
+  .locked .t .blur small{display:block;font-size:15px;color:var(--soft);padding:0;margin-top:10px;font-weight:400;letter-spacing:0}
+  .lock{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+  .lock span{background:rgba(11,11,12,.75);backdrop-filter:blur(6px);border:1px solid var(--line-hi);border-radius:999px;padding:12px 22px;font-size:14px;letter-spacing:.06em}
   .fine{font-size:13px;color:var(--muted);max-width:70ch;margin:32px auto 0}
   .hero{min-height:70vh}
   .hero .wrap{grid-template-columns:1fr}
@@ -98,22 +106,22 @@
 <section class="hero"><div class="wrap"><div>
   <span class="sqsrte-small">// THE VAULT</span>
   <h1>Money with nine lives.</h1>
-  <p class="lead" style="max-width:40ch">A shared vault, owned and run by its members. Every decision is voted on. Every move needs every key. Every rule is public.</p>
-  <div class="row"><a class="btn" href="#">Read the Whitelist</a><a class="btn ghost" href="#">Verify on-chain ↗</a></div>
+  <p class="lead" style="max-width:40ch">A shared vault, owned and run by its members. Every decision is voted on. Every move needs every key. The rules are public. The rest is for members.</p>
+  <div class="row"><a class="btn" href="#">Read the Whitelist</a><a class="btn ghost" href="#">Request an invitation</a></div>
 </div></div></section>
 
 <section style="padding-top:0"><div class="wrap">
   <div class="stats">
-    <div><div class="k">Value</div><div class="v">$100</div></div>
-    <div><div class="k">Unit price</div><div class="v">$1.00</div></div>
-    <div><div class="k">Members</div><div class="v">2</div></div>
+    <div><div class="k">Seats</div><div class="v">2<span style="color:var(--muted);font-size:24px"> / 21</span></div></div>
     <div><div class="k">Weeks</div><div class="v">1</div></div>
+    <div><div class="k">Decisions</div><div class="v">1</div></div>
+    <div><div class="k">Verdicts</div><div class="v" style="font-size:22px;line-height:1.2;margin-top:18px;color:var(--soft)">0 right<br>0 wrong</div></div>
     <div><div class="k">Lives</div><img src="../brand/lives/lives-9.png" alt="9 of 9 lives"></div>
   </div>
-  <p class="updated">Last updated Sunday 20:00 UTC · Source: the Vault's public address</p>
+  <p class="updated">Updated every Sunday. Vault value and positions are visible to members only.</p>
 
   <div class="steps">
-    <div><span class="n">01</span><h3>Contribute</h3><p>Every member adds $50 a week. Contributions buy units at that week's price, so newcomers never get a share of earlier gains.</p></div>
+    <div><span class="n">01</span><h3>Contribute</h3><p>Every member adds a fixed amount every week. Contributions buy units at that week's price, so newcomers never get a share of earlier gains.</p></div>
     <div><span class="n">02</span><h3>Propose</h3><p>Anyone can propose a move, with a thesis, an exit and a pre-mortem. Someone is always assigned to argue against it.</p></div>
     <div><span class="n">03</span><h3>Vote with your key</h3><p>A trade executes only when every member signs. The vote and the transaction are the same act.</p></div>
     <div><span class="n">04</span><h3>Review</h3><p>Every closed position gets a verdict: right, lucky, unlucky or wrong. Lucky counts as a mistake.</p></div>
@@ -125,13 +133,13 @@
   <h2>Law, policy, action.</h2>
   <div class="layers">
     <div class="layer"><span class="tag">Rigid · public</span><h3>The Whitelist</h3><p>The rules. Who decides, how, and what can never happen. Fingerprinted. Changes need near-total agreement and a 7-day wait.</p></div>
-    <div class="layer"><span class="tag">Living · members</span><h3>The Catalogue</h3><p>The playbook. Assets, leverage, sources. Revised by the members every quarter.</p></div>
-    <div class="layer"><span class="tag">Weekly · signed</span><h3>Proposals</h3><p>The moves. Discussed for 48 hours, voted on with keys, reviewed when closed.</p></div>
+    <div class="layer"><span class="tag">Living · members only</span><h3>The Catalogue</h3><p>The playbook. Assets, leverage, sources. Members only, revised every quarter.</p></div>
+    <div class="layer"><span class="tag">Weekly · redacted</span><h3>Proposals</h3><p>The moves. Voted on with keys, logged here redacted, declassified after 90 days.</p></div>
   </div>
 </div></section>
 
 <section class="lives"><div class="wrap">
-  <img src="../brand/lives/lives-grid-7.png" alt="7 of 9 lives" style="width:80%;justify-self:center">
+  <img src="../brand/lives/lives-grid-9.png" alt="9 of 9 lives" style="width:80%;justify-self:center">
   <div>
     <span class="sqsrte-small">// NINE LIVES</span>
     <h2>The cat rule.</h2>
@@ -141,18 +149,33 @@
 
 <section><div class="wrap">
   <span class="sqsrte-small">// DECISIONS</span>
-  <h2>The record.</h2>
+  <h2>The record, redacted.</h2>
+  <p style="margin-top:20px;max-width:52ch">Every decision is logged here. What we bought stays hidden for 90 days. How it turned out doesn't.</p>
   <div class="log">
-    <div><span class="id">SHASE-P-001</span><span>Vault opened · first contributions</span><span>2 / 2 keys</span><span class="ok">Executed</span></div>
-    <div><span class="id">SHASE-P-002</span><span>[Your first proposal]</span><span>— / 2 keys</span><span>In discussion</span></div>
+    <div><span class="id">SHASE-P-003</span><span><span class="bar" style="width:220px"></span></span><span>2 / 2 keys</span><span class="ok">Executed · open</span></div>
+    <div><span class="id">SHASE-P-002</span><span><span class="bar" style="width:160px"></span></span><span>2 / 2 keys</span><span class="ok">Closed · Right</span></div>
+    <div><span class="id">SHASE-P-001</span><span>ETH · <span class="bar" style="width:60px"></span> <span style="color:var(--muted);font-size:13px">&nbsp;declassified</span></span><span>2 / 2 keys</span><span class="ok">Closed · Unlucky</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="sqsrte-small">// INSIDE</span>
+  <h2>What members see.</h2>
+  <p style="margin-top:20px;max-width:52ch">The money, the moves, the playbook and every vote as it happens.</p>
+  <div class="locked" id="locked">
+    <div class="t"><div class="k">Value</div><div class="blur">$12,480<small>+3.2% this week</small></div></div>
+    <div class="t"><div class="k">Positions</div><div class="blur">ETH 31%<small>BTC 24% · USDC 22%</small></div></div>
+    <div class="t"><div class="k">The Catalogue</div><div class="blur">v0.4<small>Core · Growth · Exp.</small></div></div>
+    <div class="t"><div class="k">Live votes</div><div class="blur">P-004<small>1 / 2 keys signed</small></div></div>
+    <div class="lock"><span>Members only</span></div>
   </div>
 </div></section>
 
 <section style="text-align:center"><div class="wrap">
-  <h2>Members only. By invitation.</h2>
-  <p style="margin:24px auto 40px;max-width:46ch">The Vault isn't open to the public and doesn't accept outside money. If you want to build with us, start with the club.</p>
-  <a class="btn" href="#">Join the waitlist</a>
-  <p class="fine">This page is a public record of a private members' club. It isn't an offer, investment advice or a solicitation. Past results say nothing about the future. Members can lose everything they contribute.</p>
+  <h2>21 seats. By invitation.</h2>
+  <p style="margin:24px auto 40px;max-width:46ch">The Vault doesn't take outside money and isn't open to the public. If you want in, start by building with us.</p>
+  <a class="btn" href="#">Request an invitation</a>
+  <p class="fine">This page is a public record of a private members' club. It isn't an offer, investment advice or a solicitation. Members can lose everything they contribute.</p>
 </div></section>
 
 <footer><div class="wrap">
