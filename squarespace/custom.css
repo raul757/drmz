@@ -114,6 +114,7 @@ h1, h2 {
 .portfolio-grid-overlay .grid-item,
 .portfolio-hover-item,
 .summary-item,
+.blog-item,
 .user-items-list-item-container .list-item {
   transition: transform .3s ease, box-shadow .3s ease, outline-color .3s ease;
   outline: 1px solid transparent;
@@ -121,20 +122,38 @@ h1, h2 {
 .portfolio-grid-basic .grid-item:hover,
 .portfolio-grid-overlay .grid-item:hover,
 .summary-item:hover,
+.blog-basic-grid .blog-item:hover,
+.blog-masonry .blog-item:hover,
 .user-items-list-item-container .list-item:hover {
   transform: translateY(-4px);
   outline: 1px solid var(--shase-blood);
   box-shadow: 0 12px 40px rgba(225, 6, 32, .18);
 }
 .portfolio-grid-basic .grid-image img,
+.blog-item .image-wrapper img,
 .summary-thumbnail img {
   filter: grayscale(.6) contrast(1.05);
   transition: filter .4s ease;
 }
 .portfolio-grid-basic .grid-item:hover .grid-image img,
-.summary-item:hover .summary-thumbnail img {
+.summary-item:hover .summary-thumbnail img,
+.blog-item:hover .image-wrapper img {
   filter: none;
 }
+
+/* ---------- Work (blog) grid: category + excerpt styling ---------- */
+.blog-basic-grid .blog-item .blog-categories,
+.blog-meta-item--categories,
+.blog-item-category {
+  font-family: "Space Mono", "IBM Plex Mono", ui-monospace, monospace;
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-size: .75rem;
+  color: var(--shase-blood) !important;
+}
+.blog-basic-grid .blog-excerpt { color: var(--shase-ash); }
+.blog-item-pagination a:hover,
+.blog-list-pagination a:hover { color: var(--shase-blood); }
 
 /* ---------- Forms & newsletter ---------- */
 .form-wrapper .field-element,

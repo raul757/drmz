@@ -1,7 +1,8 @@
-# SHASE — Website copy (v1, English)
+# SHASE — Website copy (v2, English)
 
-Text in [brackets] is a placeholder for you to fill in.
+Text in [brackets] is still a placeholder.
 "Label" = set that line to **Paragraph 3** in the text editor (the Custom CSS turns it into a small red mono label).
+Name rule: **SHASE** everywhere; **shasedrmz** only in the slogan, the domain and the legal pages.
 
 ---
 
@@ -10,27 +11,27 @@ Text in [brackets] is a placeholder for you to fill in.
 - **Site title:** SHASE
 - **Header nav:** Work · About · Contact
 - **Header button:** Join the club → /contact
-- **SEO site title:** SHASE — a creative tech collective
-- **SEO description (≤155 chars):** Tools, apps, browser games and strange software, built by SHASE. A creative tech collective on its way to becoming a members' club.
+- **SEO site title:** SHASE — shase your dreams
+- **SEO description (≤155 chars):** SHASE shapes the future through the collective mind and artificial intelligence. Tools, apps, browser games and software on the road to AGI.
 
 ### Footer
 - Logo (eyes only)
-- SHASE — a creative tech collective.
-- [hello@shasedrmz.org]
-- Social icons: [your accounts only — remove the rest]
-- Small print: © 2026 SHASE · Impressum · Privacy · Cookie settings
+- SHASE — shase your dreams.
+- raul@shasedrmz.org · dennis@shasedrmz.org
+- Social: X → https://x.com/necioplit (remove all other icons)
+- Small print: © 2026 shasedrmz · Impressum · Privacy · Cookie settings
 
 ---
 
 ## Home
 
-### 1 · Hero (full height, logo large in the middle or left)
-- Label: `// SHASE — EST. 2026`
-- **H1:** We build strange, useful things.
-- Body: Tools, apps, browser games and software that shouldn't exist yet. Made by two founders, for people who like their tech with a grin.
+### 1 · Hero (full height, full grin logo on the right)
+- Label: `// SHASEDRMZ — SHASE YOUR DREAMS`
+- **H1:** Shase your dreams.
+- Body: We're shaping the future through the collective mind and artificial intelligence, one build at a time, on the road to AGI. Everything we make lives here.
 - Buttons: **See the work** → /work · **Get in touch** → /contact
 
-### 2 · The Lab (featured work: 3 cards, Summary block from the Work page)
+### 2 · The Lab (Summary block → Work blog, latest 3, grid)
 - Label: `// THE LAB`
 - **H2:** Latest experiments
 - Body: Everything we build ends up here. Click anything. Break it. Tell us.
@@ -58,22 +59,36 @@ Text in [brackets] is a placeholder for you to fill in.
 
 ---
 
-## Work (Portfolio page, URL /work)
+## Work (Blog page named "Work", URL /work)
 
-### Page intro
+Why a blog page: categories (filter by Tools / Apps / Games / Software), automatic
+pagination, newest first, and the Home "Lab" section updates itself.
+
+### Page intro (section above the blog, if your layout allows; otherwise use the page description)
 - Label: `// THE ARCHIVE`
 - **H1:** Everything we've shipped.
-- Body: Tools, apps, games and experiments. Some useful, some ridiculous, all real. Click through, try them out, and tell us what you think.
+- Body: Tools, apps, games and experiments. Some useful, some ridiculous, all real. Filter by type, try anything, tell us what you think.
 
-### Template for each project (one Portfolio item per project)
+### Blog settings
+- Layout: Basic Grid, 3 columns, 12 posts per page
+- Show: thumbnail, title, excerpt, category. Hide: author, date (optional), comments
+- Categories: Tools · Apps · Games · Software
+- Tags (optional): tech used, e.g. AI, TypeScript, Python
+
+### Template for each project (one blog post per project)
 - **Title:** [Project name]
-- **Thumbnail:** screenshot, 16:10 works best
-- Label: `[TOOL / APP / GAME / SOFTWARE] — [2026]`
-- **One-liner:** [What it does in one sentence.]
-- **What it is:** [2–3 sentences. What problem, who it's for.]
-- **Why we built it:** [1–2 sentences. The story.]
-- **Built with:** [e.g. TypeScript, Python, Claude API]
-- Buttons: **Launch** / **Play** / **Download** → [link] · **Feedback** → /contact
+- **Category:** [Tools / Apps / Games / Software]
+- **Featured image (thumbnail):** screenshot, 1600×1000 (16:10), JPG, under 300 KB
+- **Excerpt (shows on the grid):** [What it does in one sentence.]
+- **Post body:**
+  - Label: `[TOOL / APP / GAME / SOFTWARE] — [2026]`
+  - Button: **Launch** / **Play** / **Download** → [project URL, opens in new tab]
+  - **What it is:** [2–3 sentences. What problem, who it's for.]
+  - **Why we built it:** [1–2 sentences. The story.]
+  - **Built with:** [e.g. TypeScript, Python, Claude API]
+  - One screenshot, or a short **video block** instead of a GIF (much lighter)
+  - Optional: playable embed (see `project-embed.html`), only on this page, never on the grid
+  - Button: **Tell us what you think** → /contact
 
 ---
 
@@ -82,18 +97,26 @@ Text in [brackets] is a placeholder for you to fill in.
 ### Intro
 - Label: `// WHO'S BEHIND THE GRIN`
 - **H1:** Two founders. One grin.
-- Body: SHASE started as a place to put the things we build at night. It's turning into something bigger: a club for people who'd rather make the future than wait for it.
+- Body: shasedrmz — shase your dreams. SHASE exists to shape the future through the collective mind and the use of artificial intelligence, on the road to AGI. Right now that means building in public: every tool, app, game and experiment goes up here. Next, it becomes a club.
 
 ### Manifesto (big text, one line per paragraph)
 - We build first and explain later.
 - We ship things people can actually click.
 - We'd rather be strange than boring.
-- We work together, or not at all.
+- The collective mind beats the lone genius.
 - The future is a club. You're early.
 
 ### Founders (two columns)
-- **[Name]** — [Role, e.g. Co-founder, code & chaos]. [One sentence about you.] [link]
-- **[Name]** — [Role, e.g. Co-founder, design & ideas]. [One sentence about you.] [link]
+
+**Raul**
+Label: `// CO-FOUNDER`
+TradFi neobroker builder // trader // coder of the vibes // we fuck around and find out
+raul@shasedrmz.org
+
+**Dennis**
+Label: `// CO-FOUNDER`
+Physical / digital builder // designer // vibe whisperer // endurance above all
+dennis@shasedrmz.org
 
 ### CTA
 - **H2:** Want in?
@@ -108,7 +131,7 @@ Text in [brackets] is a placeholder for you to fill in.
 - **H1:** Say something.
 - Body: Want to collaborate, give feedback on something we built, or get on the list for the club? This goes straight to the founders. We usually answer within a few days.
 
-### Form block
+### Form block (send submissions to raul@shasedrmz.org and dennis@shasedrmz.org)
 - Name (required)
 - Email (required)
 - What's this about? (dropdown, required): Collaboration · Feedback on our work · Join the club · Press · Something else
@@ -118,6 +141,8 @@ Text in [brackets] is a placeholder for you to fill in.
 - After-submit message: Got it. A human will get back to you soon.
 
 ### Side column
-- Email: [hello@shasedrmz.org]
-- Socials: [list]
+- Label: `// DIRECT LINE`
+- Raul — raul@shasedrmz.org
+- Dennis — dennis@shasedrmz.org
+- X — @necioplit
 - Newsletter block: **Join the waitlist** (same as Home)
