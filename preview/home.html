@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHASE — homepage preview</title>
+<link rel="icon" href="../brand/shase-favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  /* Stand-in for Squarespace Site Styles (colors + fonts set in the editor) */
+  :root{--void:#0A0A0B;--paper:#F2EFEA;--blood:#E10620;--ember:#480000;--ash:#8A8A8F}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--void);color:var(--paper);font:400 17px/1.6 Inter,system-ui,sans-serif}
+  h1,h2,h3{font-family:"Space Grotesk",sans-serif;font-weight:500;letter-spacing:-.02em;line-height:1.05}
+  h1{font-size:clamp(48px,6.5vw,92px)} h2{font-size:clamp(34px,4vw,56px)} h3{font-size:24px}
+  a{color:inherit}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+  header{position:sticky;top:0;z-index:10;background:rgba(10,10,11,.8);backdrop-filter:blur(10px);border-bottom:1px solid rgba(225,6,32,.18)}
+  header .wrap{display:flex;align-items:center;gap:40px;height:84px}
+  header img{height:52px}
+  nav{display:flex;gap:32px;margin-left:auto;font-family:"Space Mono",monospace;font-size:13px}
+  nav a{text-decoration:none}
+  .btn{display:inline-block;padding:16px 28px;background:var(--paper);color:var(--void);text-decoration:none;font:700 13px "Space Mono",monospace}
+  .btn.red{background:var(--blood);color:var(--paper)}
+  .btn.ghost{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 1px rgba(242,239,234,.4)}
+  section{padding:120px 0;border-top:1px solid rgba(225,6,32,.18)}
+  .hero{min-height:88vh;display:flex;align-items:center;border-top:0;padding:80px 0;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center}
+  .hero img.mark{width:100%;filter:drop-shadow(0 0 60px rgba(225,6,32,.25))}
+  .hero p.lead{font-size:20px;color:#cfcac2;max-width:34ch;margin:28px 0 40px}
+  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 40%,rgba(225,6,32,.14),transparent 55%)}
+  .cursor::after{content:"_";color:var(--blood);animation:b 1.1s steps(1) infinite}
+  @keyframes b{50%{opacity:0}}
+  /* the bits that come from custom.css */
+  .sqsrte-small{font:400 12.5px "Space Mono",monospace;text-transform:uppercase;letter-spacing:.18em;color:var(--blood);margin-bottom:22px;display:block}
+  h1,h2{text-shadow:-1px 0 rgba(225,6,32,.55),1px 0 rgba(0,229,255,.25)}
+  .btn{letter-spacing:.14em;text-transform:uppercase}
+  .row{display:flex;gap:16px;flex-wrap:wrap}
+  .head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px}
+  .head p{color:#cfcac2;max-width:42ch}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{outline:1px solid rgba(242,239,234,.1);transition:.3s}
+  .card:first-child{outline-color:var(--blood);box-shadow:0 12px 40px rgba(225,6,32,.18);transform:translateY(-4px)}
+  .thumb{aspect-ratio:16/10;background:repeating-linear-gradient(135deg,#141416 0 12px,#18181b 12px 24px);display:grid;place-items:center;color:var(--ash);font:12px "Space Mono",monospace}
+  .card .meta{padding:22px}
+  .card .meta p{color:#bdb8b0;font-size:15px;margin-top:8px}
+  .four{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(242,239,234,.12)}
+  .four div{padding:32px 28px 8px 0}
+  .four div+div{padding-left:28px;border-left:1px solid rgba(242,239,234,.12)}
+  .four p{color:#bdb8b0;font-size:15px;margin-top:12px}
+  .four .n{font:12px "Space Mono",monospace;color:var(--blood);display:block;margin-bottom:28px}
+  .club{background:linear-gradient(180deg,var(--void),#140405)}
+  .club .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+  .club img{width:80%;justify-self:center;filter:drop-shadow(0 0 40px rgba(225,6,32,.45))}
+  .club p{color:#cfcac2;margin:24px 0 32px;max-width:46ch}
+  .nl{display:flex;max-width:480px}
+  .nl input{flex:1;background:transparent;border:1px solid rgba(242,239,234,.25);border-right:0;color:var(--paper);padding:16px 18px;font:15px Inter}
+  .nl input:focus{outline:none;border-color:var(--blood)}
+  small{display:block;color:var(--ash);margin-top:12px;font-size:13px}
+  .cta{text-align:center}
+  .cta p{color:#cfcac2;margin:20px auto 36px;max-width:50ch}
+  footer{border-top:1px solid rgba(225,6,32,.18);padding:56px 0 40px;color:var(--ash);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:40px}
+  footer img{height:40px}
+  footer .fine{font:12px "Space Mono",monospace;letter-spacing:.08em}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>")}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="../brand/shase-eyes-white.png" alt="SHASE">
+  <nav><a href="#">WORK</a><a href="#">ABOUT</a><a href="#">CONTACT</a></nav>
+  <a class="btn red" href="#">Join the club</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="sqsrte-small">// SHASE — EST. 2026</span>
+    <h1 class="cursor">We build strange, useful things.</h1>
+    <p class="lead">Tools, apps, browser games and software that shouldn't exist yet. Made by two founders, for people who like their tech with a grin.</p>
+    <div class="row"><a class="btn" href="#">See the work</a><a class="btn ghost" href="#">Get in touch</a></div>
+  </div>
+  <img class="mark" src="../brand/shase-logo-white.png" alt="SHASE logo">
+</div></section>
+
+<section><div class="wrap">
+  <div class="head">
+    <div><span class="sqsrte-small">// THE LAB</span><h2>Latest experiments</h2></div>
+    <p>Everything we build ends up here. Click anything. Break it. Tell us.</p>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="thumb">[ SCREENSHOT ]</div><div class="meta"><span class="sqsrte-small" style="margin-bottom:10px">GAME — 2026</span><h3>[Project one]</h3><p>One sentence about what it does.</p></div></div>
+    <div class="card"><div class="thumb">[ SCREENSHOT ]</div><div class="meta"><span class="sqsrte-small" style="margin-bottom:10px">TOOL — 2026</span><h3>[Project two]</h3><p>One sentence about what it does.</p></div></div>
+    <div class="card"><div class="thumb">[ SCREENSHOT ]</div><div class="meta"><span class="sqsrte-small" style="margin-bottom:10px">APP — 2026</span><h3>[Project three]</h3><p>One sentence about what it does.</p></div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="sqsrte-small">// WHAT WE MAKE</span><h2 style="margin-bottom:56px">Four kinds of trouble</h2>
+  <div class="four">
+    <div><span class="n">01</span><h3>Tools</h3><p>Small utilities that fix one annoying thing really well.</p></div>
+    <div><span class="n">02</span><h3>Apps</h3><p>Bigger builds for the web and your phone.</p></div>
+    <div><span class="n">03</span><h3>Games</h3><p>Browser games you can play in ten seconds and lose an hour to.</p></div>
+    <div><span class="n">04</span><h3>Software</h3><p>Experiments in AI, automation and everything in between.</p></div>
+  </div>
+</div></section>
+
+<section class="club"><div class="wrap">
+  <img src="../brand/shase-eyes-white.png" alt="">
+  <div>
+    <span class="sqsrte-small">// SOMETHING IS COMING</span>
+    <h2>The club opens soon.</h2>
+    <p>SHASE is becoming a members' club for people who build the future: a small, invite-first circle of builders, artists and tinkerers working on AI and tech together. Membership opens later. The waitlist is open now.</p>
+    <div class="nl"><input placeholder="your@email.com"><a class="btn red" href="#">Join the waitlist</a></div>
+    <small>No spam. One email when the doors open.</small>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <h2>Got an idea? A bug?<br>A reason we should meet?</h2>
+  <p>We read everything. Collaborations, feedback, wild ideas — send it over.</p>
+  <a class="btn" href="#">Contact us</a>
+</div></section>
+
+<footer><div class="wrap">
+  <div style="display:flex;align-items:center;gap:18px"><img src="../brand/shase-eyes-white.png" alt=""><span>SHASE — a creative tech collective.<br>[hello@shasedrmz.org]</span></div>
+  <div class="fine">© 2026 SHASE · IMPRESSUM · PRIVACY · COOKIES</div>
+</div></footer>
+</body>
+</html>
