@@ -13,3 +13,4 @@ Assets and code for the SHASE website (shasedrmz.org, hosted on Squarespace 7.1)
 - `preview/` — static mockup of the proposed homepage
 - `fund/` — SHASE Vault: `whitelist.md` (rules), `catalogue.md` (playbook), `operations.md` (setup, ritual, bot, legal), `website.md` (Vault + Whitelist pages)
 - `brand/lives/` — Nine Lives graphics (0–9 lives, row and 3×3 grid)
+- `tracker/` — members-only live history of the Vault wallet (open `tracker/index.html` for the demo; deploy guide inside)

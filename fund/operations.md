@@ -25,7 +25,7 @@ member holds a key, **the vote and the transaction are the same act.**
 | 3 | Create **the Vault**: a Safe multisig on **Base** (cheap fees), **2-of-3** | Safe{Wallet} (app.safe.global) | Signer 1 Raul, signer 2 Dennis, signer 3 a **cold backup key** split between you (each holds half, stored apart). If one device dies, the money isn't frozen forever, and still no one can move it alone. |
 | 4 | Create **the Treasury**: second Safe, same signers | Safe{Wallet} | Entry fees and costs, kept apart from investments |
 | 5 | Set up the clubhouse | **Discord** server | Forums, roles and bots beat Telegram for structure. Use Telegram only for push alerts. |
-| 6 | Set up the ledger | Google Sheet (day 1), later automatic | Contributions, units, unit price, decisions |
+| 6 | Set up the ledger + live tracker | Google Sheet for units and unit price · `tracker/` for the live history | Every movement paired with a member or proposal, members only |
 | 7 | Send the first contribution | $50 USDC each → Vault | Units issued at $1.00 |
 | 8 | Publish the Vault page and the Whitelist on shasedrmz.org | Squarespace (see website.md) | Public face: behavior, not money (Whitelist Art. 9) |
 
