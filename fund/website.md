@@ -65,7 +65,7 @@ Small line: Updated every Sunday. Vault value and positions are visible to membe
 - Label: `// THE WHITELIST · v0.1`
 - **H1:** The rules.
 - Body: The founding rules of the SHASE Vault. They say who decides, how, and what can never happen. They're short on purpose and hard to change on purpose.
-- Meta line (small): Version 0.1 · In force since [date] · SHA-256 `c175e618…477f5b`
+- Meta line (small): Version 0.1 · In force since [date] · SHA-256 `cb1a3dd3…827a9c`
   (fingerprint of fund/whitelist.md; recompute and update on every version)
 - Then the full text of `fund/whitelist.md`: each Article as an **H3**, each rule as a paragraph.
   Hard limits (Article 6) and the exit right (Article 7) in a slightly highlighted box (surface background).

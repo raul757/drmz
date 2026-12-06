@@ -21,7 +21,7 @@
 ## Article 2 — Membership
 2.1 Membership is **by invitation only**. A candidate needs a sponsor who is already a member, and the approval of the members under Article 4.
 2.2 The Vault has **at most 21 members**. Small enough that everyone knows everyone.
-2.3 Every member must **actively take part**: read proposals, vote, and review. The Vault has no passive investors. *(This is the core of the club, and also its likely legal foundation. See operations.md, Legal.)*
+2.3 Every member must **actively take part**: read proposals, vote, and review. The Vault has no passive investors. *(This is the core of the club, and also its likely legal foundation.)*
 2.4 **Entry fee:** a one-time **$200**. It goes to the **Treasury** (Article 10), never into the Vault, and buys no units. It is the price of admission and pays for the infrastructure.
 2.5 **Inactive status:** a member who misses 3 votes in a row, or 4 contributions in a row, becomes inactive. Inactive members keep their units but lose their vote. After 8 weeks of inactivity, they are exited under Article 7.
 

@@ -49,13 +49,14 @@ h2 { font-weight: 500 !important; line-height: 1.08 !important; }
   text-wrap: pretty;
 }
 
-/* "Label" style: set a line to Paragraph 3 → small gray caps */
+/* Paragraph 3 → small gray text (labels, fine print, meta lines).
+   Type labels in CAPS yourself, e.g. "// THE VAULT"; sentences stay normal case. */
 .sqs-html-content p.sqsrte-small {
   color: var(--muted) !important;
-  text-transform: uppercase;
-  letter-spacing: .2em;
-  font-size: .75rem !important;
-  line-height: 1.4 !important;
+  text-transform: none !important;
+  letter-spacing: .06em;
+  font-size: .78rem !important;
+  line-height: 1.55 !important;
 }
 
 /* ---------- Links: white, thin underline that brightens ---------- */
@@ -225,7 +226,7 @@ h2 { font-weight: 500 !important; line-height: 1.08 !important; }
 #footer-sections .sqs-html-content p { color: var(--muted) !important; }
 
 /* ---------- Home hero: faint red glow from the eyes ---------- */
-.homepage #sections > .page-section:first-child .section-background {
+.homepage #page .page-section:first-child .section-background {
   background:
     radial-gradient(60% 70% at 72% 45%, rgba(225, 6, 32, .10), transparent 70%),
     var(--bg) !important;
@@ -234,7 +235,7 @@ h2 { font-weight: 500 !important; line-height: 1.08 !important; }
 /* ---------- Gentle fade-in as sections scroll into view ----------
    Chrome, Edge, Safari 26+. Other browsers simply show everything. */
 @supports (animation-timeline: view()) {
-  #sections .page-section .content-wrapper,
+  #page .page-section .content-wrapper,
   .blog-basic-grid .blog-item,
   .summary-item {
     animation: shase-rise linear both;
