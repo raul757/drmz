@@ -63,3 +63,13 @@
 - `tracker/`: live Vault history app
 - `preview/`: mockups (home, vault, tracker)
 - `screenshots/`: reports from the browser session
+
+## Next project: content automation tool (multi-agent)
+- **Build it in this repo** (`raul757/drmz`), in its own folder: **`content-engine/`**. Keep it apart from the website files.
+- **Inputs it can read straight from the repo:**
+  - this brief (brand, voice, disclosure rules)
+  - `squarespace/copy.md` (approved copy and voice examples)
+  - `fund/whitelist.md` (what may be said about the Vault)
+  - `brand/` (images for posts)
+- **Hard rule for every agent:** the disclosure rules above. Add a reviewer/compliance agent that blocks any post mentioning Vault money, returns, positions, addresses or solicitation.
+- **First channel:** X @necioplit. The website's Work blog is fed manually (Squarespace has no API for creating posts).
