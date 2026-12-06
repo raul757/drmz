@@ -2,6 +2,8 @@
 
 Assets and code for the SHASE website (shasedrmz.org, hosted on Squarespace 7.1).
 
+**New session? Start with `SHASE_CONTEXT.md`.**
+
 - `brand/` — logo (black for light backgrounds, white for dark), eyes-only mark, favicon
 - `squarespace/custom.css` — paste into Website → Pages → Website Tools → Custom CSS
 - `squarespace/copy.md` — page copy for Home, Work, About, Contact
